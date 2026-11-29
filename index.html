@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Pribadi - Ilham</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2563eb",
+              secondary: "#1e40af",
+              darkbg: "#0f172a",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+          <a
+            href="#home"
+            class="text-2xl font-bold text-primary focus:outline-none focus:ring-2 focus:ring-primary rounded"
+          >
+            Ilham<span class="text-gray-800">kurnia zaky</span>
+          </a>
+
+          <div class="hidden md:flex items-center gap-8">
+            <a
+              href="#home"
+              class="text-gray-600 hover:text-primary focus:text-primary transition"
+              >Home</a
+            >
+            <a
+              href="#tentang"
+              class="text-gray-600 hover:text-primary focus:text-primary transition"
+              >Tentang</a
+            >
+            <a
+              href="#proyek"
+              class="text-gray-600 hover:text-primary focus:text-primary transition"
+              >Proyek</a
+            >
+            <a
+              href="#kontak"
+              class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary active:scale-95 focus:ring-2 focus:ring-offset-2 focus:ring-primary transition"
+            >
+              Kontak
+            </a>
+          </div>
+
+          <button
+            id="menu-toggle"
+            aria-label="Toggle Menu"
+            class="md:hidden text-gray-600 hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary rounded p-1"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div
+          id="mobile-menu"
+          class="hidden md:hidden pb-4 border-t border-gray-100 mt-2 pt-2"
+        >
+          <a href="#home" class="block py-2 text-gray-600 hover:text-primary"
+            >Home</a
+          >
+          <a href="#tentang" class="block py-2 text-gray-600 hover:text-primary"
+            >Tentang</a
+          >
+          <a href="#proyek" class="block py-2 text-gray-600 hover:text-primary"
+            >Proyek</a
+          >
+          <a
+            href="#kontak"
+            class="block mt-2 bg-primary text-white px-4 py-2 rounded-lg text-center hover:bg-secondary active:bg-blue-900"
+          >
+            Kontak
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      id="home"
+      class="bg-gradient-to-br from-darkbg via-slate-900 to-indigo-950 text-white py-20 md:py-28"
+    >
+      <div
+        class="container mx-auto px-4 text-center flex flex-col items-center"
+      >
+        <div
+          class="w-32 h-32 md:w-36 md:h-36 rounded-full bg-gradient-to-tr from-primary to-cyan-400 p-1 mb-6 shadow-xl"
+        >
+          <div class="w-full h-full rounded-full bg-slate-900 overflow-hidden">
+            <img
+              src="foto saya.jpeg"
+              alt="Foto Profil"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+        </div>
+
+        <h1
+          class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4"
+        >
+          Ilham kurnia zaky
+        </h1>
+
+        <p class="text-lg md:text-2xl text-blue-300 font-medium mb-8">
+          Network Technician | Network Engineer
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="#proyek"
+            class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-secondary active:scale-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-darkbg focus:ring-primary transition"
+          >
+            Lihat Proyek
+          </a>
+          <a
+            href="#kontak"
+            class="border-2 border-gray-300 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-darkbg active:scale-95 focus:outline-none focus:ring-2 focus:ring-white transition"
+          >
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="py-16 md:py-24 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-14">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">
+            Tentang Saya
+          </h2>
+          <div class="w-16 h-1 bg-primary mx-auto rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <h3 class="text-2xl font-semibold text-gray-800 mb-2">
+              Halo! Saya Budi Santoso
+            </h3>
+            <p>
+              Saya memiliki pengalaman dalam perancangan, instalasi, dan
+              pemeliharaan infrastruktur IT. Terampil mengelola konfigurasi
+              router, switch, dan keaamanan jaringan untuk memastikan koneksi
+              yang stabil dan optimal.
+            </p>
+
+            <p>
+              Sebagai teknisi profesional, memastikan jaringan internet tetap
+              berjalan tanpa buffering. Hali usuran kabel, router, dan
+              troubleshooting.
+            </p>
+            <p>
+              Saat ini saya terus mengeksplor tentang keaamanan jaringa secara
+              terus menerus agar tidak terjadi kesalahan.
+            </p>
+          </div>
+
+          <div
+            class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-sm"
+          >
+            <h3 class="text-2xl font-semibold text-gray-800 mb-6">
+              Keahlian & Teknologi
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span
+                class="px-4 py-2 bg-orange-100 text-orange-700 font-medium rounded-full text-sm hover:bg-orange-200 transition cursor-default"
+                >Cabling</span
+              >
+              <span
+                class="px-4 py-2 bg-blue-100 text-blue-700 font-medium rounded-full text-sm hover:bg-blue-200 transition cursor-default"
+                >AP</span
+              >
+              <span
+                class="px-4 py-2 bg-yellow-100 text-yellow-800 font-medium rounded-full text-sm hover:bg-yellow-200 transition cursor-default"
+                >Routing</span
+              >
+              <span
+                class="px-4 py-2 bg-cyan-100 text-cyan-700 font-medium rounded-full text-sm hover:bg-cyan-200 transition cursor-default"
+                >Switching</span
+              >
+              <span
+                class="px-4 py-2 bg-sky-100 text-sky-700 font-medium rounded-full text-sm hover:bg-sky-200 transition cursor-default"
+                >MikroTik</span
+              >
+              <span
+                class="px-4 py-2 bg-purple-100 text-purple-700 font-medium rounded-full text-sm hover:bg-purple-200 transition cursor-default"
+                >DNS</span
+              >
+              <span
+                class="px-4 py-2 bg-emerald-100 text-emerald-700 font-medium rounded-full text-sm hover:bg-emerald-200 transition cursor-default"
+                >Firewall</span
+              >
+              <span
+                class="px-4 py-2 bg-gray-200 text-gray-800 font-medium rounded-full text-sm hover:bg-gray-300 transition cursor-default"
+                >Troubleshoooting</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyek" class="py-16 md:py-24 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-14">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">
+            Proyek Pilihan
+          </h2>
+          <div class="w-16 h-1 bg-primary mx-auto rounded mb-4"></div>
+          <p class="text-gray-600 max-w-xl mx-auto">
+            Beberapa proyek yang pernah saya kerjakan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col"
+          >
+            <div
+              class="relative h-48 overflow-hidden bg-gradient-to-r from-blue-500 to-indigo-600 flex items-center justify-center text-white text-5xl"
+            >
+              <img
+                src="Keamanan.jpeg"
+                alt="Keamanan & pemantauan jaringan"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col bg-black text-white">
+              <h3 class="text-xl font-bold text-white mb-2">
+                Keamanan & pemantauan jaringan
+              </h3>
+              <p class="text-white text-sm leading-relaxed mb-6 flex-1">
+                Membatasi port, memblokir akses tidak sah, dan mengatur keamanan
+                Wi-Fi.
+              </p>
+              <a
+                href="#"
+                class="inline-block text-center bg-primary text-white font-medium px-5 py-2.5 rounded-lg hover:bg-secondary active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col"
+          >
+            <div
+              class="relative h-48 overflow-hidden bg-gradient-to-r from-blue-500 to-indigo-600 flex items-center justify-center text-white text-5xl"
+            >
+              <img
+                src="Instalasi.jpeg"
+                alt="Keamanan & pemantauan jaringan"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col bg-black text-white">
+              <h3 class="text-xl font-bold text-white mb-2">
+                Konfigurasi jaringan & Manajemen Bandwidth
+              </h3>
+              <p class="text-white text-sm leading-relaxed mb-6 flex-1">
+                Mengatur routing, DHCP, subnetting, captive portal/hotspot,
+                serta pembagiann bandwidth agar koneksi ridak salinng berebut.
+              </p>
+              <a
+                href="#"
+                class="inline-block text-center bg-primary text-white font-medium px-5 py-2.5 rounded-lg hover:bg-secondary active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col"
+          >
+            <div
+              class="relative h-48 overflow-hidden bg-gradient-to-r from-blue-500 to-indigo-600 flex items-center justify-center text-white text-5xl"
+            >
+              <img
+                src="Routing.jpeg"
+                alt="Keamanan & pemantauan jaringan"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent"
+              ></div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col bg-black text-white">
+              <h3 class="text-xl font-bold text-white mb-2">
+                Instalasi & Pengkabelan
+              </h3>
+              <p class="text-white text-sm leading-relaxed mb-6 flex-1">
+                Melakukan splicing kabel serat opticm pengujian redaman dengan
+                Optical power meter (OPM) dan visual fault locator (VFL),
+                analisis jalur dengan OTDR serta konfigurai perangkat GPON.
+              </p>
+              <a
+                href="#"
+                class="inline-block text-center bg-primary text-white font-medium px-5 py-2.5 rounded-lg hover:bg-secondary active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="kontak" class="bg-darkbg text-gray-300 pt-16 pb-8">
+      <div class="container mx-auto px-4">
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-gray-800"
+        >
+          <div>
+            <h4 class="text-xl font-bold text-white mb-4">Info Kontak</h4>
+            <p class="text-gray-400 text-sm mb-3">
+              Ayo bekerja sama dengan saya melalui kontak ini:
+            </p>
+            <ul class="space-y-2 text-sm">
+              <li>
+                Email:
+                <a
+                  href="mailto:ilhamkurnia29807@gmail.com"
+                  class="text-blue-400 hover:underline"
+                  >ilhamkurnia29807@gmail.com</a
+                >
+              </li>
+              <li>Telepon: +62 857-2641-2734</li>
+              <li>Lokasi: Yogyakarta, Indonesia</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold text-white mb-4">Navigasi</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="#home" class="hover:text-white transition">Home</a>
+              </li>
+              <li>
+                <a href="#tentang" class="hover:text-white transition"
+                  >Tentang Saya</a
+                >
+              </li>
+              <li>
+                <a href="#proyek" class="hover:text-white transition"
+                  >Proyek Pilihan</a
+                >
+              </li>
+              <li>
+                <a href="#kontak" class="hover:text-white transition">Kontak</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-bold text-white mb-4">Media Sosial</h4>
+            <p class="text-gray-400 text-sm mb-4">
+              Ikuti pembaruan proyek dan tulisan saya di media sosial:
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a
+                href="#"
+                class="px-3 py-1.5 bg-gray-800 rounded text-sm text-gray-200 hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary transition"
+              >
+                [Google
+              </a>
+              <a
+                href="#"
+                class="px-3 py-1.5 bg-gray-800 rounded text-sm text-gray-200 hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary transition"
+              >
+                [Whatsapp]
+              </a>
+              <a
+                href="#"
+                class="px-3 py-1.5 bg-gray-800 rounded text-sm text-gray-200 hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary transition"
+              >
+                [Instagram]
+              </a>
+              <a
+                href="#"
+                class="px-3 py-1.5 bg-gray-800 rounded text-sm text-gray-200 hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary transition"
+              >
+                [Website kami]
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center text-gray-500 text-sm pt-8">
+          &copy; 2026 Ilham kurnia zaky. By Tailwind CSS.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuToggle.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
